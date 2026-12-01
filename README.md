@@ -30,7 +30,7 @@ First version released
 
 - Farming Simulator 25
 - PC/Mac
-- Multiplayer support: yes
+- Multiplayer support: we will see
 
 ## Installation
 
